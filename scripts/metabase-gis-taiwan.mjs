@@ -341,6 +341,8 @@ async function uploadToMetabase({ profile, file }) {
 }
 
 // Setup semantic types
+// Update Taiwan GIS data with proper semantic types for X-ray and map visualizations
+// Uses state/province level for cities and city level for districts
 async function setupSemanticTypes({ profile }) {
   // Get the recently uploaded table
   const tables = runMb(profile, ["table", "list", "--include", "fields", "--format", "json"]);
@@ -356,7 +358,10 @@ async function setupSemanticTypes({ profile }) {
     return;
   }
   
+  log("Setting up semantic types for Taiwan GIS data...");
+  
   // Set semantic types for each field
+  // Taiwan administrative divisions: city=State/province level, district=City level
   for (const field of taiwanTable.fields) {
     let semanticType = null;
     
@@ -371,9 +376,12 @@ async function setupSemanticTypes({ profile }) {
         break;
       case "city":
       case "city_en":
-        semanticType = "type/City";
+        // Taiwan cities are省级 administrative divisions (similar to states/provinces)
+        semanticType = "type/State";
         break;
       case "district":
+      case "district_en":
+        // Taiwan districts are city-level administrative divisions
         semanticType = "type/City";
         break;
       default:

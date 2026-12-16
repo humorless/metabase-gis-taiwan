@@ -89,12 +89,12 @@ This:
 
 The skill automatically sets these semantic types:
 
-| Field | Semantic Type | Description |
-|-------|--------------|-------------|
 | `lat` | `type/Latitude` | Latitude for maps |
 | `lng` | `type/Longitude` | Longitude for maps |
-| `city` | `type/City` | City name for filters |
-| `district` | `type/City` | District name for filters |
+| `city` | `type/State` | Taiwan county-level administrative divisions (省級) |
+| `city_en` | `type/State` | English county-level names |
+| `district` | `type/City` | Taiwan district-level administrative divisions (城市級) |
+| `district_en` | `type/City` | English district-level names |
 
 ## Common Mistakes
 

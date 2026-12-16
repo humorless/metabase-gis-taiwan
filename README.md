@@ -10,7 +10,13 @@ Automated setup of Taiwan geographic data for Metabase. Download coordinates fro
 - **Automatic data download** from OpenStreetMap
 - **22 Taiwan cities** with coordinates
 - **374 districts** with coordinates  
-- **Semantic type auto-configuration** (Latitude, Longitude, City)
+- **Enhanced semantic type auto-configuration**: 
+  - `lat` → `type/Latitude` (for map positioning)
+  - `lng` → `type/Longitude` (for map positioning)
+  - `city` → `type/State` (county-level administrative divisions)
+  - `city_en` → `type/State` (English county-level names)
+  - `district` → `type/City` (district-level administrative divisions)
+  - `district_en` → `type/City` (English district-level names)
 - **Map visualizations** ready to use
 - **Customer geographic analysis** examples
 - **Agent-compatible** (works with metabase-as-code)
@@ -37,10 +43,13 @@ node scripts/metabase-gis-taiwan.mjs download
 mb upload csv --file data/taiwan_cities.csv
 mb upload csv --file data/taiwan_districts.csv
 
-# 3. Setup semantic types in Metabase UI:
-#    - lat → Latitude
-#    - lng → Longitude  
-#    - city → City
+# 3. Semantic types are now auto-configured:
+#    - lat → type/Latitude
+#    - lng → type/Longitude
+#    - city → type/State (county-level)
+#    - city_en → type/State
+#    - district → type/City (district-level)
+#    - district_en → type/City
 
 # 4. Create cards and dashboard in Metabase UI
 ```
@@ -139,16 +148,19 @@ ORDER BY total_sales DESC
 
 | Field | Type | Description |
 |-------|------|-------------|
-| lat | `type/Latitude` | Latitude coordinate |
-| lng | `type/Longitude` | Longitude coordinate |
-| city | `type/City` | City name (with dropdown filter) |
-| district | `type/City` | District name (with dropdown filter) |
+| lat | `type/Latitude` | Latitude coordinate for maps |
+| lng | `type/Longitude` | Longitude coordinate for maps |
+| city | `type/State` | County-level administrative division (省級) |
+| city_en | `type/State` | English county-level name |
+| district | `type/City` | District-level administrative division (城市級) |
+| district_en | `type/City` | English district-level name |
 
 ## 📖 Documentation
 
 - **SKILL.md** - Agent skill documentation (for AI coding agents)
 - **REPO_GUIDE.md** - Repository structure and deployment guide
 - **COMPLETED.md** - Implementation details and examples
+- **CHANGELOG.md** - Version history and release notes
 
 ## 🤝 Integration with metabase-as-code
 
