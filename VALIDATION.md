@@ -285,15 +285,13 @@ main().catch(err => {
 
 Add to `SKILL.md`:
 
-```markdown
-## 🛡️ Validation and Error Prevention
-
 ### Pre-Upload Checks
 
 Before uploading GIS data to Metabase, run validation:
 
 ```bash
-node scripts/metabase-gis-taiwan.mjs validate
+node scripts/validate-gis-data.mjs
+```
 ```
 
 This checks:
