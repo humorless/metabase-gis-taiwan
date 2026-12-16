@@ -183,10 +183,10 @@ metabase-gis-taiwan setup --profile local
 
 ## 📷 Screenshots
 
-| Map Visualization | City Data Table |
-|-------------------|-----------------|
-| ![Map](screenshots/taiwan-cities-map.png) | ![City Data](screenshots/customer-distribution.png) |
-| Interactive Taiwan cities map using OpenStreetMap | Taiwan cities table with lat/lng coordinates |
+| City Data Table | Map Visualization |
+|-----------------|-------------------|
+| ![City Data](screenshots/taiwan-cities-map.png) | ![Map](screenshots/customer-distribution.png) |
+| Taiwan cities table with lat/lng coordinates | Interactive Taiwan cities map using OpenStreetMap |
 
 ## 🎯 Next Steps
 
