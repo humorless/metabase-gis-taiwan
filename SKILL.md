@@ -117,11 +117,7 @@ Watch out for these rationalizations:
 | "The UI change is minor, it won't matter" | Small changes accumulate and break automation |
 | "I'll commit the changes later" | Later never comes; changes stay untracked |
 
-## References
-
-- **VALIDATION.md** - Detailed validation procedures and error prevention
 - **README.md** - Overview and quick start guide
-- **REPO_GUIDE.md** - Repository structure and deployment guide
 - **OpenStreetMap Nominatim API** - Coordinates data source
 - **Metabase Maps Docs** - Map visualization documentation
 - **mb CLI Documentation** - Command-line interface reference

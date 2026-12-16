@@ -28,8 +28,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - `district` → `type/City` (district-level administrative divisions)
   - `district_en` → `type/City` (English district-level names)
 - 📊 Map visualization cards ready to use
-- 📑 Complete GIS dashboard template
-- 📖 Comprehensive documentation (SKILL.md, README.md, VALIDATION.md)
+- 📖 Comprehensive documentation (SKILL.md, README.md)
+
 - 🛠️ CLI tool (`metabase-gis-taiwan.mjs`) for automation
 
 ### Features
@@ -58,10 +58,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Metabase CLI (`mb`) v1.48.0+
 - OpenStreetMap Nominatim API (free, no API key required)
 
-### Documentation
 - SKILL.md - Agent skill documentation
 - README.md - Quick start and usage guide
-- VALIDATION.md - Validation procedures and error prevention
 - REPO_GUIDE.md - Repository structure and deployment guide
 
 ---
