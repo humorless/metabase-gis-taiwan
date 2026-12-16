@@ -1,5 +1,8 @@
 # Taiwan GIS for Metabase 🇹🇼
 
+[![Dashboard Preview](https://placehold.co/1200x600/4a90e2/ffffff?text=Taiwan+GIS+Dashboard+Preview)](https://github.com/your-org/metabase-gis-taiwan)
+*Figure 1: Taiwan GIS Dashboard with map visualization*
+
 Automated setup of Taiwan geographic data for Metabase. Download coordinates from OpenStreetMap, upload to Metabase, and create map visualizations with one command.
 
 ## ✨ Features
@@ -17,7 +20,7 @@ Automated setup of Taiwan geographic data for Metabase. Download coordinates fro
 ### Method 1: Automated (Recommended)
 
 ```bash
-git clone https://github.com/your-org/metabase-taiwan-gis.git
+git clone https://github.com/your-org/metabase-gis-taiwan.git
 cd metabase-taiwan-gis
 ./quickstart.sh --profile local
 ```
@@ -26,7 +29,7 @@ cd metabase-taiwan-gis
 
 ```bash
 # 1. Download data
-git clone https://github.com/your-org/metabase-taiwan-gis.git
+git clone https://github.com/your-org/metabase-gis-taiwan.git
 cd metabase-taiwan-gis
 node scripts/metabase-taiwan-gis.mjs download
 
@@ -61,8 +64,14 @@ mb upload csv --file data/taiwan_districts.csv
 ### 1. Map Visualization 🗺️
 Create beautiful maps of Taiwan showing all cities and districts.
 
+![Taiwan Cities Map](https://placehold.co/800x500/27ae60/ffffff?text=Taiwan+Cities+Map+Visualization)
+*Figure 2: Interactive map showing all 22 Taiwan counties/cities*
+
 ### 2. Customer Geographic Analysis 📍
 Analyze where your customers are located across Taiwan.
+
+![Customer Distribution](https://placehold.co/800x500/e74c3c/ffffff?text=Customer+Geographic+Distribution)
+*Figure 3: Customer distribution by region*
 
 ### 3. Sales by Region 📈
 Combine sales data with geographic information.
@@ -178,11 +187,20 @@ metabase-taiwan-gis setup --profile local
 
 **Upload failed?** Check you're authenticated with `mb auth status`.
 
+## 📷 Screenshots Gallery
+
+| Dashboard | Map | Quick Start |
+|-----------|-----|-------------|
+| ![Dashboard](https://placehold.co/400x250/4a90e2/ffffff?text=Taiwan+GIS+Dashboard) | ![Map](https://placehold.co/400x250/27ae60/ffffff?text=Taiwan+Map) | ![CLI](https://placehold.co/400x250/f39c12/ffffff?text=Quick+Start) |
+| Full dashboard with table & map | Interactive Taiwan map | One-command setup |
+
+*Click images for full-resolution versions* *(replace with real screenshots from `screenshots/` directory)*
+
 ## 🎯 Next Steps
 
-1. Explore the [metabase-taiwan-gis repository](https://github.com/your-org/metabase-taiwan-gis)
+1. Explore the [metabase-gis-taiwan repository](https://github.com/your-org/metabase-gis-taiwan)
 2. Try the [tutorial](docs/tutorial.md)
-3. Join our [community](https://github.com/your-org/metabase-taiwan-gis/discussions)
+3. Join our [community](https://github.com/your-org/metabase-gis-taiwan/discussions)
 
 ## 📄 License
 
