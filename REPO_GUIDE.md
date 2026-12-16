@@ -3,12 +3,12 @@
 ## 📁 Repo Structure
 
 ```
-metabase-taiwan-gis/
+metabase-gis-taiwan/
 ├── SKILL.md                    # Agent skill description (required by metabase-as-code)
 ├── README.md                   # User-facing documentation
 ├── package.json                # Node.js package configuration
 ├── scripts/
-│   └── metabase-taiwan-gis.mjs            # Main CLI script (metabase-taiwan-gis)
+│   └── metabase-gis-taiwan.mjs            # Main CLI script (metabase-gis-taiwan)
 ├── data/
 │   ├── taiwan_cities.csv       # 22 Taiwan cities (can be regenerated)
 │   └── taiwan_districts.csv    # 374 Taiwan districts (can be regenerated)
@@ -31,9 +31,9 @@ metabase-taiwan-gis/
 
 1. **Download data**
    ```bash
-   git clone https://github.com/your-org/metabase-taiwan-gis.git
-   cd metabase-taiwan-gis
-   node scripts/metabase-taiwan-gis.mjs download --output ./data
+   git clone https://github.com/your-org/metabase-gis-taiwan-gis-taiwan.git
+   cd metabase-gis-taiwan
+   node scripts/metabase-gis-taiwan.mjs download --output ./data
    ```
 
 2. **Upload to Metabase**
@@ -54,11 +54,11 @@ metabase-taiwan-gis/
    - Table view showing cities
    - Dashboard combining both
 
-### Option 2: Automated Setup (With metabase-taiwan-gis)
+### Option 2: Automated Setup (With metabase-gis-taiwan)
 
 ```bash
-git clone https://github.com/your-org/metabase-taiwan-gis.git
-cd metabase-taiwan-gis
+git clone https://github.com/your-org/metabase-gis-taiwan-gis-taiwan.git
+cd metabase-gis-taiwan
 npx . setup --profile local
 ```
 
@@ -75,7 +75,7 @@ If using the metabase-as-code skill:
 ```bash
 # The skill will automatically:
 # 1. Detect when you need Taiwan GIS
-# 2. Use metabase-taiwan-gis to set it up
+# 2. Use metabase-gis-taiwan to set it up
 # 3. Track IDs and manage updates
 ```
 
@@ -92,8 +92,8 @@ If using the metabase-as-code skill:
 
 **Structure:**
 ```bash
-mkdir metabase-taiwan-gis
-cd metabase-taiwan-gis
+mkdir metabase-gis-taiwan
+cd metabase-gis-taiwan
 
 # Initialize
 git init
@@ -103,7 +103,7 @@ npm init
 # - SKILL.md (agent skill)
 # - README.md (user docs)
 # - package.json
-# - scripts/metabase-taiwan-gis.mjs
+# - scripts/metabase-gis-taiwan.mjs
 # - data/*.csv
 # - metabase/definitions
 
@@ -124,15 +124,15 @@ jobs:
       - uses: actions/setup-node@v3
         with:
           node-version: '20'
-      - run: node scripts/metabase-taiwan-gis.mjs --help
-      - run: node scripts/metabase-taiwan-gis.mjs download --output ./test-data
+      - run: node scripts/metabase-gis-taiwan.mjs --help
+      - run: node scripts/metabase-gis-taiwan.mjs download --output ./test-data
       - run: test -f ./test-data/taiwan_cities.csv
 ```
 
 ### 2. npm Package (Alternative)
 
 **Benefits:**
-- Easy installation: `npm install -g @your-org/metabase-taiwan-gis`
+- Easy installation: `npm install -g @your-org/metabase-gis-taiwan-gis-taiwan`
 - Can be published to npm registry
 - Works with `npx`
 
@@ -140,10 +140,10 @@ jobs:
 ```bash
 # Update package.json
 {
-  "name": "@your-org/metabase-taiwan-gis",
+  "name": "@your-org/metabase-gis-taiwan-gis-taiwan",
   "version": "0.1.0",
   "bin": {
-    "metabase-taiwan-gis": "scripts/metabase-taiwan-gis.mjs"
+    "metabase-gis-taiwan": "scripts/metabase-gis-taiwan.mjs"
   },
   "type": "module"
 }
@@ -178,13 +178,13 @@ COPY data/ data/
 # Make executable
 RUN chmod +x scripts/*.mjs
 
-CMD ["node", "scripts/metabase-taiwan-gis.mjs"]
+CMD ["node", "scripts/metabase-gis-taiwan.mjs"]
 ```
 
 **Build and run:**
 ```bash
-docker build -t metabase-taiwan-gis .
-docker run -v $(pwd)/data:/app/data metabase-taiwan-gis download
+docker build -t metabase-gis-taiwan .
+docker run -v $(pwd)/data:/app/data metabase-gis-taiwan download
 ```
 
 ## 🎯 Skill Design Patterns (参考 metabase-as-code)
@@ -208,10 +208,10 @@ description: >-
 
 Follow `mbac` pattern:
 ```bash
-metabase-taiwan-gis init      # Setup
-metabase-taiwan-gis push      # Deploy
-metabase-taiwan-gis status    # Check
-metabase-taiwan-gis diff      # Compare
+metabase-gis-taiwan init      # Setup
+metabase-gis-taiwan push      # Deploy
+metabase-gis-taiwan status    # Check
+metabase-gis-taiwan diff      # Compare
 ```
 
 ### 3. Placeholders
@@ -246,7 +246,7 @@ Maintain `ids/local.json`:
 | **Purpose** | General Metabase content | Taiwan-specific GIS data |
 | **Scope** | All Metabase items | Taiwan coordinates + maps |
 | **Data Source** | User-provided | OpenStreetMap API |
-| **Command** | `mbac push` | `metabase-taiwan-gis setup` |
+| **Command** | `mbac push` | `metabase-gis-taiwan setup` |
 | **Placeholders** | `@card:`, `@table:` | Same pattern |
 | **ID Tracking** | `ids/*.json` | Same pattern |
 | **Integration** | Standalone skill | Can use metabase-as-code |
@@ -290,7 +290,7 @@ Maintain `ids/local.json`:
 - [ ] SKILL.md added
 - [ ] README.md written
 - [ ] package.json configured
-- [ ] scripts/metabase-taiwan-gis.mjs working
+- [ ] scripts/metabase-gis-taiwan.mjs working
 - [ ] data/ folder committed
 - [ ] Test run on clean Metabase
 - [ ] Documentation complete
@@ -300,6 +300,6 @@ Maintain `ids/local.json`:
 ## 📞 Support
 
 For issues:
-- GitHub Issues: https://github.com/your-org/metabase-taiwan-gis/issues
+- GitHub Issues: https://github.com/your-org/metabase-gis-taiwan-gis-taiwan/issues
 - Discord: #metabase-gis channel
 - Email: gis@yourcompany.com

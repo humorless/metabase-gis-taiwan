@@ -1,6 +1,6 @@
 # Taiwan GIS for Metabase 🇹🇼
 
-[![Dashboard Preview](https://placehold.co/1200x600/4a90e2/ffffff?text=Taiwan+GIS+Dashboard+Preview)](https://github.com/your-org/metabase-gis-taiwan)
+[![Dashboard Preview](https://placehold.co/1200x600/4a90e2/ffffff?text=Taiwan+GIS+Dashboard+Preview)](https://github.com/your-org/metabase-gis-taiwan-gis-taiwan)
 *Figure 1: Taiwan GIS Dashboard with map visualization*
 
 Automated setup of Taiwan geographic data for Metabase. Download coordinates from OpenStreetMap, upload to Metabase, and create map visualizations with one command.
@@ -20,8 +20,8 @@ Automated setup of Taiwan geographic data for Metabase. Download coordinates fro
 ### Method 1: Automated (Recommended)
 
 ```bash
-git clone https://github.com/your-org/metabase-gis-taiwan.git
-cd metabase-taiwan-gis
+git clone https://github.com/your-org/metabase-gis-taiwan-gis-taiwan.git
+cd metabase-gis-taiwan
 ./quickstart.sh --profile local
 ```
 
@@ -29,9 +29,9 @@ cd metabase-taiwan-gis
 
 ```bash
 # 1. Download data
-git clone https://github.com/your-org/metabase-gis-taiwan.git
-cd metabase-taiwan-gis
-node scripts/metabase-taiwan-gis.mjs download
+git clone https://github.com/your-org/metabase-gis-taiwan-gis-taiwan.git
+cd metabase-gis-taiwan
+node scripts/metabase-gis-taiwan.mjs download
 
 # 2. Upload to Metabase
 mb upload csv --file data/taiwan_cities.csv
@@ -83,30 +83,30 @@ Optimize delivery routes based on customer locations.
 
 ```bash
 # Download data only
-node scripts/metabase-taiwan-gis.mjs download
+node scripts/metabase-gis-taiwan.mjs download
 
 # Full setup (download + upload + setup)
-node scripts/metabase-taiwan-gis.mjs setup --profile local
+node scripts/metabase-gis-taiwan.mjs setup --profile local
 
 # Upload specific file
-node scripts/metabase-taiwan-gis.mjs upload --file data/taiwan_cities.csv
+node scripts/metabase-gis-taiwan.mjs upload --file data/taiwan_cities.csv
 
 # Check status
-node scripts/metabase-taiwan-gis.mjs status --profile local
+node scripts/metabase-gis-taiwan.mjs status --profile local
 
 # Create dashboard
-node scripts/metabase-taiwan-gis.mjs create-dashboard --profile local
+node scripts/metabase-gis-taiwan.mjs create-dashboard --profile local
 ```
 
 ## 📁 Repository Structure
 
 ```
-metabase-taiwan-gis/
+metabase-gis-taiwan/
 ├── SKILL.md              # Agent skill (metabase-as-code compatible)
 ├── README.md            # This file
 ├── package.json         # Node.js package
 ├── scripts/
-│   └── metabase-taiwan-gis.mjs     # Main CLI tool
+│   └── metabase-gis-taiwan.mjs     # Main CLI tool
 ├── data/
 │   ├── taiwan_cities.csv
 │   └── taiwan_districts.csv
@@ -165,7 +165,7 @@ This tool works seamlessly with the [metabase-as-code](https://github.com/humorl
 metabase-as-code push --all  # Push everything from repo
 
 # Or use the GIS-specific commands
-metabase-taiwan-gis setup --profile local
+metabase-gis-taiwan setup --profile local
 ```
 
 ## 🌐 Data Source
@@ -198,9 +198,9 @@ metabase-taiwan-gis setup --profile local
 
 ## 🎯 Next Steps
 
-1. Explore the [metabase-gis-taiwan repository](https://github.com/your-org/metabase-gis-taiwan)
+1. Explore the [metabase-gis-taiwan repository](https://github.com/your-org/metabase-gis-taiwan-gis-taiwan)
 2. Try the [tutorial](docs/tutorial.md)
-3. Join our [community](https://github.com/your-org/metabase-gis-taiwan/discussions)
+3. Join our [community](https://github.com/your-org/metabase-gis-taiwan-gis-taiwan/discussions)
 
 ## 📄 License
 

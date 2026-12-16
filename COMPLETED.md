@@ -140,7 +140,7 @@
 ## 📁 Repository Structure
 
 ```
-metabase-taiwan-gis/
+metabase-gis-taiwan/
 ├── SKILL.md                    # Agent skill (metabase-as-code compatible)
 ├── README.md                   # User documentation
 ├── REPO_GUIDE.md              # Repository guide
@@ -167,7 +167,7 @@ metabase-taiwan-gis/
 git init
 git add .
 git commit -m "Initial Taiwan GIS setup"
-git remote add origin https://github.com/your-org/metabase-taiwan-gis.git
+git remote add origin https://github.com/your-org/metabase-gis-taiwan-gis-taiwan.git
 git push -u origin main
 ```
 
@@ -183,14 +183,14 @@ npm publish --access public
 ```
 
 **Benefits:**
-- ✅ `npm install -g @your-org/metabase-taiwan-gis`
-- ✅ `npx @your-org/metabase-taiwan-gis setup`
+- ✅ `npm install -g @your-org/metabase-gis-taiwan-gis-taiwan`
+- ✅ `npx @your-org/metabase-gis-taiwan-gis-taiwan setup`
 - ✅ Easy updates
 
 ### Option 3: Docker Image
 ```bash
-docker build -t metabase-taiwan-gis .
-docker run -v $(pwd):/data metabase-taiwan-gis setup
+docker build -t metabase-gis-taiwan .
+docker run -v $(pwd):/data metabase-gis-taiwan setup
 ```
 
 **Benefits:**
@@ -216,8 +216,8 @@ docker run -v $(pwd):/data metabase-taiwan-gis setup
 
 ### Quick Start:
 ```bash
-git clone https://github.com/your-org/metabase-taiwan-gis.git
-cd metabase-taiwan-gis
+git clone https://github.com/your-org/metabase-gis-taiwan-gis-taiwan.git
+cd metabase-gis-taiwan
 node scripts/mbac-gis.mjs setup --profile local
 ```
 

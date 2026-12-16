@@ -1,4 +1,4 @@
-// metabase-taiwan-gis: Taiwan GIS setup for Metabase
+// metabase-gis-taiwan: Taiwan GIS setup for Metabase
 // This script helps set up Taiwan geographic data in Metabase
 
 import { spawnSync } from "node:child_process";
@@ -93,16 +93,16 @@ async function main() {
   const cmd = opts._[0];
 
   if (opts.help || opts.h) {
-    log(`metabase-taiwan-gis: Taiwan GIS setup for Metabase (v${VERSION})
+    log(`metabase-gis-taiwan: Taiwan GIS setup for Metabase (v${VERSION})
 
 Usage:
-  metabase-taiwan-gis init [--profile NAME] [--database NAME]
-  metabase-taiwan-gis download [--profile NAME] [--output DIR]
-  metabase-taiwan-gis upload [--profile NAME] [--file FILE]
-  metabase-taiwan-gis setup [--profile NAME] [--database NAME]
-  metabase-taiwan-gis create-dashboard [--profile NAME] [--name NAME]
-  metabase-taiwan-gis status [--profile NAME]
-  metabase-taiwan-gis --version
+  metabase-gis-taiwan init [--profile NAME] [--database NAME]
+  metabase-gis-taiwan download [--profile NAME] [--output DIR]
+  metabase-gis-taiwan upload [--profile NAME] [--file FILE]
+  metabase-gis-taiwan setup [--profile NAME] [--database NAME]
+  metabase-gis-taiwan create-dashboard [--profile NAME] [--name NAME]
+  metabase-gis-taiwan status [--profile NAME]
+  metabase-gis-taiwan --version
 
 Commands:
   init           Initialize Taiwan GIS setup (download and setup)
@@ -121,15 +121,15 @@ Options:
   --force          Overwrite existing items
 
 Examples:
-  metabase-taiwan-gis init --profile local
-  metabase-taiwan-gis setup --profile prod --database "Production DB"
-  metabase-taiwan-gis download --output ./data/taiwan
+  metabase-gis-taiwan init --profile local
+  metabase-gis-taiwan setup --profile prod --database "Production DB"
+  metabase-gis-taiwan download --output ./data/taiwan
 `);
     return;
   }
 
   if (opts.version) {
-    log(`metabase-taiwan-gis v${VERSION}`);
+    log(`metabase-gis-taiwan v${VERSION}`);
     return;
   }
 

@@ -1,10 +1,10 @@
 ---
-name: metabase-taiwan-gis
+name: metabase-gis-taiwan
 description: >-
   Use when you need to create, deploy, or fix Taiwan GIS (geographic information system) content for Metabase. This includes setting up Taiwan city/district coordinates, creating map visualizations, analyzing customer geographic distribution, or integrating GIS data with sales data. Not for general Metabase questions or admin settings; use metabase-cli for those.
 ---
 
-# metabase-taiwan-gis
+# metabase-gis-taiwan
 
 This skill provides automated setup of Taiwan GIS data for Metabase. It uses official `mb` CLI to:
 - Download Taiwan city/district coordinates from OpenStreetMap

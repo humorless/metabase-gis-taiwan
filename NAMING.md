@@ -26,24 +26,24 @@
 
 ### GitHub Repository
 ```
-github.com/your-org/metabase-gis-taiwan
+github.com/your-org/metabase-gis-taiwan-gis-taiwan
 ```
 
 ### NPM Package
 ```
-@your-org/metabase-gis-taiwan
+@your-org/metabase-gis-taiwan-gis-taiwan
 ```
 
 ### CLI Command
 ```
-metabase-taiwan-gis
+metabase-gis-taiwan
 ```
 
 ### npm bin entry
 ```json
 {
   "bin": {
-    "metabase-taiwan-gis": "scripts/metabase-taiwan-gis.mjs"
+    "metabase-gis-taiwan": "scripts/metabase-gis-taiwan.mjs"
   }
 }
 ```
@@ -96,7 +96,7 @@ Automated setup of Taiwan geographic data for Metabase.
 ## Quick Start
 
 ```bash
-git clone https://github.com/your-org/metabase-gis-taiwan.git
+git clone https://github.com/your-org/metabase-gis-taiwan-gis-taiwan.git
 cd metabase-gis-taiwan
 ./quickstart.sh --profile local
 ```

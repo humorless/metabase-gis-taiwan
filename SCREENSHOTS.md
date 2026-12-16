@@ -130,7 +130,7 @@ Replace the current Quick Start section with:
 ### Automated (Recommended)
 
 ```bash
-git clone https://github.com/your-org/metabase-gis-taiwan.git
+git clone https://github.com/your-org/metabase-gis-taiwan-gis-taiwan.git
 cd metabase-gis-taiwan
 ./quickstart.sh --profile local
 ```

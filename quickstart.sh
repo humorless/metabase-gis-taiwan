@@ -48,7 +48,7 @@ echo ""
 
 # Download data
 echo -e "${BLUE}📦 Downloading Taiwan coordinates...${NC}"
-node scripts/metabase-taiwan-gis.mjs download
+node scripts/metabase-gis-taiwan.mjs download
 
 # Upload to Metabase
 echo -e "${BLUE}📤 Uploading data to Metabase...${NC}"
@@ -56,7 +56,7 @@ echo -e "${BLUE}📤 Uploading data to Metabase...${NC}"
 # Check if data folder exists
 if [ ! -d "./data" ]; then
     echo -e "${YELLOW}⚠️  Data folder not found, downloading...${NC}"
-    node scripts/metabase-taiwan-gis.mjs download
+    node scripts/metabase-gis-taiwan.mjs download
 fi
 
 # Upload cities

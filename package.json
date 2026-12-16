@@ -1,14 +1,14 @@
 {
-  "name": "metabase-taiwan-gis",
+  "name": "metabase-gis-taiwan",
   "version": "0.1.0",
   "description": "Taiwan GIS setup for Metabase - automatically download coordinates and create map visualizations",
-  "main": "scripts/metabase-taiwan-gis.mjs",
+  "main": "scripts/metabase-gis-taiwan.mjs",
   "type": "module",
   "scripts": {
-    "test": "node scripts/metabase-taiwan-gis.mjs --help"
+    "test": "node scripts/metabase-gis-taiwan.mjs --help"
   },
   "bin": {
-    "metabase-taiwan-gis": "scripts/metabase-taiwan-gis.mjs"
+    "metabase-gis-taiwan": "scripts/metabase-gis-taiwan.mjs"
   },
   "keywords": [
     "metabase",
@@ -24,6 +24,6 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/your-org/metabase-taiwan-gis.git"
+    "url": "https://github.com/your-org/metabase-gis-taiwan-gis-taiwan.git"
   }
 }
