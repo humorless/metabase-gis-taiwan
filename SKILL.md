@@ -116,7 +116,7 @@ Watch out for these rationalizations:
 | "I don't have time to run status check" | Fixing issues takes more time |
 | "The UI change is minor, it won't matter" | Small changes accumulate and break automation |
 | "I'll commit the changes later" | Later never comes; changes stay untracked |
-
+- **VALIDATION.md** - Detailed validation procedures and error prevention
 - **README.md** - Overview and quick start guide
 - **OpenStreetMap Nominatim API** - Coordinates data source
 - **Metabase Maps Docs** - Map visualization documentation
