@@ -155,11 +155,7 @@ ORDER BY total_sales DESC
 | district | `type/City` | District-level administrative division (城市級) |
 | district_en | `type/City` | English district-level name |
 
-## 📖 Documentation
-
 - **SKILL.md** - Agent skill documentation (for AI coding agents)
-- **REPO_GUIDE.md** - Repository structure and deployment guide
-- **COMPLETED.md** - Implementation details and examples
 - **CHANGELOG.md** - Version history and release notes
 
 ## 🤝 Integration with metabase-as-code

@@ -60,7 +60,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - SKILL.md - Agent skill documentation
 - README.md - Quick start and usage guide
-- REPO_GUIDE.md - Repository structure and deployment guide
 
 ---
 
