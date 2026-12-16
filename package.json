@@ -1,6 +1,6 @@
 {
   "name": "metabase-gis-taiwan",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Taiwan GIS setup for Metabase - automatically download coordinates and create map visualizations",
   "main": "scripts/metabase-gis-taiwan.mjs",
   "type": "module",

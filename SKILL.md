@@ -8,7 +8,7 @@ description: >-
 
 # metabase-gis-taiwan
 
-This skill provides automated setup of Taiwan GIS data for Metabase. It uses the official `mb` CLI to:
+This skill provides automated setup of Taiwan GIS data for Metabase. It uses the `metabase-gis-taiwan.mjs` script to:
 
 - Download Taiwan city/district coordinates from OpenStreetMap
 - Upload GIS data to Metabase
@@ -35,19 +35,19 @@ This skill provides automated setup of Taiwan GIS data for Metabase. It uses the
 
 | Task | Command |
 |------|---------|
-| Initialize Taiwan GIS setup | `mbac gis init --profile local --database "Sample Database"` |
-| Push all GIS content to Metabase | `mbac gis push --profile local` |
-| Check GIS status | `mbac gis status --profile local` |
-| Refresh Taiwan coordinates | `mbac gis refresh --profile local` |
-| Create custom map card | `mbac gis create-card --name <name> --type map` |
-| Create dashboard | `mbac gis create-dashboard --name "台灣GIS儀表板"` |
+| Initialize Taiwan GIS setup | `node scripts/metabase-gis-taiwan.mjs setup --profile local --database "Sample Database"` |
+| Push all GIS content to Metabase | `node scripts/metabase-gis-taiwan.mjs setup --profile local` |
+| Check GIS status | `node scripts/metabase-gis-taiwan.mjs status --profile local` |
+| Refresh Taiwan coordinates | `node scripts/metabase-gis-taiwan.mjs download` |
+| Create custom map card | (Manual step in Metabase UI after upload) |
+| Create dashboard | `node scripts/metabase-gis-taiwan.mjs create-dashboard --profile local` |
 
 ## Core Workflow
 
 ### 1. Initialize GIS Setup
 
 ```bash
-mbac gis init --profile local --database "Sample Database"
+node scripts/metabase-gis-taiwan.mjs setup --profile local --database "Sample Database"
 ```
 
 This downloads:
@@ -76,7 +76,7 @@ metabase/
 ### 3. Push to Metabase
 
 ```bash
-mbac gis push --profile local
+node scripts/metabase-gis-taiwan.mjs setup --profile local
 ```
 
 This:
@@ -100,11 +100,11 @@ The skill automatically sets these semantic types:
 
 | Mistake | Why It's Bad | Fix |
 |---------|--------------|-----|
-| Editing GIS content directly in Metabase UI | Changes won't be tracked in git | Use `mbac gis` commands only |
-| Editing `ids/` files manually | Can cause ID mismatches | Regenerate with `mbac gis push` |
-| Using `mb card create` for GIS | Bypasses skill validation | Use `mbac gis push` |
+| Editing GIS content directly in Metabase UI | Changes won't be tracked in git | Use script commands only |
+| Editing `ids/` files manually | Can cause ID mismatches | Regenerate with script |
+| Using `mb card create` for GIS | Bypasses skill validation | Use script commands |
 | Pushing to production without testing | Can break dashboards | Test on non-production first |
-| Skipping `mbac diff` | May overwrite UI changes | Always run `mbac diff` before push |
+| Skipping status check | May cause issues | Always run status before push |
 
 ## Red Flags
 
@@ -113,7 +113,7 @@ Watch out for these rationalizations:
 | Excuse | Reality |
 |--------|---------|
 | "I'll just make one quick change in the UI" | Changes won't be tracked, causes merge conflicts later |
-| "I don't have time to run mbac diff" | Fixing merge conflicts takes more time |
+| "I don't have time to run status check" | Fixing issues takes more time |
 | "The UI change is minor, it won't matter" | Small changes accumulate and break automation |
 | "I'll commit the changes later" | Later never comes; changes stay untracked |
 
@@ -128,7 +128,7 @@ Watch out for these rationalizations:
 
 ## Best Practices
 
-1. **Always use `mbac` instead of direct `mb` commands** for GIS content
+1. **Always use the script** instead of direct `mb` commands for GIS content
 2. **Commit `ids/` folder** to track Metabase IDs
 3. **Use semantic types** for all GIS fields
 4. **Test on non-production first** before pushing to production
