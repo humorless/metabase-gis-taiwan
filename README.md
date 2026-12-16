@@ -1,6 +1,6 @@
 # Taiwan GIS for Metabase 🇹🇼
 
-[![Dashboard Preview](https://placehold.co/1200x600/4a90e2/ffffff?text=Taiwan+GIS+Dashboard+Preview)](https://github.com/your-org/metabase-gis-taiwan-gis-taiwan)
+[![Dashboard Preview](https://placehold.co/1200x600/4a90e2/ffffff?text=Taiwan+GIS+Dashboard+Preview)](https://github.com/humorless/metabase-gis-taiwan)
 *Figure 1: Taiwan GIS Dashboard with map visualization*
 
 Automated setup of Taiwan geographic data for Metabase. Download coordinates from OpenStreetMap, upload to Metabase, and create map visualizations with one command.
@@ -20,7 +20,7 @@ Automated setup of Taiwan geographic data for Metabase. Download coordinates fro
 ### Method 1: Automated (Recommended)
 
 ```bash
-git clone https://github.com/your-org/metabase-gis-taiwan-gis-taiwan.git
+git clone https://github.com/humorless/metabase-gis-taiwan.git
 cd metabase-gis-taiwan
 ./quickstart.sh --profile local
 ```
@@ -29,7 +29,7 @@ cd metabase-gis-taiwan
 
 ```bash
 # 1. Download data
-git clone https://github.com/your-org/metabase-gis-taiwan-gis-taiwan.git
+git clone https://github.com/humorless/metabase-gis-taiwan.git
 cd metabase-gis-taiwan
 node scripts/metabase-gis-taiwan.mjs download
 
@@ -162,7 +162,7 @@ This tool works seamlessly with the [metabase-as-code](https://github.com/humorl
 
 ```bash
 # Use the metabase-as-code skill to manage all Metabase content
-metabase-as-code push --all  # Push everything from repo
+mbac push --all  # Push everything from repo
 
 # Or use the GIS-specific commands
 metabase-gis-taiwan setup --profile local
@@ -198,9 +198,9 @@ metabase-gis-taiwan setup --profile local
 
 ## 🎯 Next Steps
 
-1. Explore the [metabase-gis-taiwan repository](https://github.com/your-org/metabase-gis-taiwan-gis-taiwan)
-2. Try the [tutorial](docs/tutorial.md)
-3. Join our [community](https://github.com/your-org/metabase-gis-taiwan-gis-taiwan/discussions)
+1. Explore the [metabase-gis-taiwan repository](https://github.com/humorless/metabase-gis-taiwan)
+2. Try the quickstart script instead
+3. Join our [community](https://github.com/humorless/metabase-gis-taiwan/discussions)
 
 ## 📄 License
 
