@@ -5,6 +5,15 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.1.2] - 2024-12-16
+
+### Fixed
+- 🛠️ Fixed quickstart.sh to use `setup` command for automated semantic types
+- 🛠️ Fixed VALIDATION.md command references (validate → validate-gis-data.mjs)
+
+### Changed
+- 📦 Updated package version to 0.1.2
+
 ## [0.1.1] - 2024-12-16
 
 ### Fixed
@@ -28,9 +37,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - `district` → `type/City` (district-level administrative divisions)
   - `district_en` → `type/City` (English district-level names)
 - 📊 Map visualization cards ready to use
+- 📑 Complete GIS dashboard template
 - 📖 Comprehensive documentation (SKILL.md, README.md)
-
-- 🛠️ CLI tool (`metabase-gis-taiwan.mjs`) for automation
 
 ### Features
 - Automatic data download from OpenStreetMap Nominatim API
@@ -58,10 +66,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Metabase CLI (`mb`) v1.48.0+
 - OpenStreetMap Nominatim API (free, no API key required)
 
+### Documentation
 - SKILL.md - Agent skill documentation
 - README.md - Quick start and usage guide
 
 ---
 
+[0.1.2]: https://github.com/humorless/metabase-gis-taiwan/releases/tag/v0.1.2
 [0.1.1]: https://github.com/humorless/metabase-gis-taiwan/releases/tag/v0.1.1
 [0.1.0]: https://github.com/humorless/metabase-gis-taiwan/releases/tag/v0.1.0
