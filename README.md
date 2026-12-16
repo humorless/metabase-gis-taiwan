@@ -1,7 +1,7 @@
 # Taiwan GIS for Metabase 🇹🇼
 
-[![Dashboard Preview](https://placehold.co/1200x600/4a90e2/ffffff?text=Taiwan+GIS+Dashboard+Preview)](https://github.com/humorless/metabase-gis-taiwan)
-*Figure 1: Taiwan GIS Dashboard with map visualization*
+![Taiwan Cities Map](screenshots/taiwan-cities-map.png)
+*Interactive Taiwan cities map using OpenStreetMap*
 
 Automated setup of Taiwan geographic data for Metabase. Download coordinates from OpenStreetMap, upload to Metabase, and create map visualizations with one command.
 
@@ -64,20 +64,14 @@ mb upload csv --file data/taiwan_districts.csv
 ### 1. Map Visualization 🗺️
 Create beautiful maps of Taiwan showing all cities and districts.
 
-![Taiwan Cities Map](https://placehold.co/800x500/27ae60/ffffff?text=Taiwan+Cities+Map+Visualization)
-*Figure 2: Interactive map showing all 22 Taiwan counties/cities*
+![Taiwan Cities Map](screenshots/taiwan-cities-map.png)
+*Interactive Taiwan cities map using OpenStreetMap*
 
 ### 2. Customer Geographic Analysis 📍
 Analyze where your customers are located across Taiwan.
 
-![Customer Distribution](https://placehold.co/800x500/e74c3c/ffffff?text=Customer+Geographic+Distribution)
-*Figure 3: Customer distribution by region*
-
-### 3. Sales by Region 📈
-Combine sales data with geographic information.
-
-### 4. Logistics & Delivery 🚚
-Optimize delivery routes based on customer locations.
+![Customer Distribution](screenshots/customer-distribution.png)
+*Customer distribution by region (from PEOPLE table)*
 
 ## 🛠️ Commands
 
@@ -187,14 +181,12 @@ metabase-gis-taiwan setup --profile local
 
 **Upload failed?** Check you're authenticated with `mb auth status`.
 
-## 📷 Screenshots Gallery
+## 📷 Screenshots
 
-| Dashboard | Map | Quick Start |
-|-----------|-----|-------------|
-| ![Dashboard](https://placehold.co/400x250/4a90e2/ffffff?text=Taiwan+GIS+Dashboard) | ![Map](https://placehold.co/400x250/27ae60/ffffff?text=Taiwan+Map) | ![CLI](https://placehold.co/400x250/f39c12/ffffff?text=Quick+Start) |
-| Full dashboard with table & map | Interactive Taiwan map | One-command setup |
-
-*Click images for full-resolution versions* *(replace with real screenshots from `screenshots/` directory)*
+| Map Visualization | City Data Table |
+|-------------------|-----------------|
+| ![Map](screenshots/taiwan-cities-map.png) | ![City Data](screenshots/customer-distribution.png) |
+| Interactive Taiwan cities map using OpenStreetMap | Taiwan cities table with lat/lng coordinates |
 
 ## 🎯 Next Steps
 
@@ -207,5 +199,4 @@ metabase-gis-taiwan setup --profile local
 MIT License - feel free to use in your projects!
 
 ---
-
 **Created for Metabase users who want to visualize Taiwan data! 🇹🇼**

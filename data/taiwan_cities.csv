@@ -1,22 +1,22 @@
 city,city_en,district,district_en,lat,lng
-台北市,Taipei City,,,25.0375,121.5637
-台中市,Taichung City,,,24.1632,120.6478
-台南市,Tainan City,,,22.9912,120.185
-高雄市,Kaohsiung City,,,22.6203,120.312
-桃園市,Taoyuan City,,,24.993,121.301
-新竹市,Hsinchu City,,,24.8111,120.9667
-嘉義市,Chiayi City,,,23.4758,120.4467
-基隆市,Keelung City,,,25.1317,121.7447
-新北市,New Taipei City,,,25.012,121.4657
-苗栗縣,Miaoli County,,,24.5617,120.8167
-彰化縣,Changhua County,,,24.0833,120.5667
-南投縣,Nantou County,,,23.925,120.6833
-雲林縣,Yunlin County,,,23.7167,120.5333
-嘉義縣,Chiayi County,,,23.4667,120.45
-屏東縣,Pingtung County,,,22.6667,120.4667
-宜蘭縣,Yilan County,,,24.7667,121.75
-花蓮縣,Hualien County,,,23.9833,121.6
-台東縣,Taitung County,,,22.75,121.15
-澎湖縣,Penghu County,,,23.5667,119.5833
-金門縣,Kinmen County,,,24.4333,118.3833
-連江縣,Lienchiang County,,,26.15,119.9667
+台北市,Taipei City,台北市,Taipei City,25.0375,121.5637
+台中市,Taichung City,台中市,Taichung City,24.1632,120.6478
+台南市,Tainan City,台南市,Tainan City,22.9912,120.185
+高雄市,Kaohsiung City,高雄市,Kaohsiung City,22.6203,120.312
+桃園市,Taoyuan City,桃園市,Taoyuan City,24.993,121.301
+新竹市,Hsinchu City,新竹市,Hsinchu City,24.8111,120.9667
+嘉義市,Chiayi City,嘉義市,Chiayi City,23.4758,120.4467
+基隆市,Keelung City,基隆市,Keelung City,25.1317,121.7447
+新北市,New Taipei City,新北市,New Taipei City,25.012,121.4657
+苗栗縣,Miaoli County,苗栗縣,Miaoli County,24.5617,120.8167
+彰化縣,Changhua County,彰化縣,Changhua County,24.0833,120.5667
+南投縣,Nantou County,南投縣,Nantou County,23.925,120.6833
+雲林縣,Yunlin County,雲林縣,Yunlin County,23.7167,120.5333
+嘉義縣,Chiayi County,嘉義縣,Chiayi County,23.4667,120.45
+屏東縣,Pingtung County,屏東縣,Pingtung County,22.6667,120.4667
+宜蘭縣,Yilan County,宜蘭縣,Yilan County,24.7667,121.75
+花蓮縣,Hualien County,花蓮縣,Hualien County,23.9833,121.6
+台東縣,Taitung County,台東縣,Taitung County,22.75,121.15
+澎湖縣,Penghu County,澎湖縣,Penghu County,23.5667,119.5833
+金門縣,Kinmen County,金門縣,Kinmen County,24.4333,118.3833
+連江縣,Lienchiang County,連江縣,Lienchiang County,26.15,119.9667
