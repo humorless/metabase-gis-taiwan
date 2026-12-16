@@ -31,7 +31,7 @@ metabase-gis-taiwan/
 
 1. **Download data**
    ```bash
-   git clone https://github.com/your-org/metabase-gis-taiwan-gis-taiwan.git
+   git clone https://github.com/humorless/metabase-gis-taiwan.git
    cd metabase-gis-taiwan
    node scripts/metabase-gis-taiwan.mjs download --output ./data
    ```
@@ -57,7 +57,7 @@ metabase-gis-taiwan/
 ### Option 2: Automated Setup (With metabase-gis-taiwan)
 
 ```bash
-git clone https://github.com/your-org/metabase-gis-taiwan-gis-taiwan.git
+git clone https://github.com/humorless/metabase-gis-taiwan.git
 cd metabase-gis-taiwan
 npx . setup --profile local
 ```
@@ -132,7 +132,7 @@ jobs:
 ### 2. npm Package (Alternative)
 
 **Benefits:**
-- Easy installation: `npm install -g @your-org/metabase-gis-taiwan-gis-taiwan`
+- Easy installation: `npm install -g @humorless/metabase-gis-taiwan`
 - Can be published to npm registry
 - Works with `npx`
 
@@ -140,7 +140,7 @@ jobs:
 ```bash
 # Update package.json
 {
-  "name": "@your-org/metabase-gis-taiwan-gis-taiwan",
+  "name": "@humorless/metabase-gis-taiwan",
   "version": "0.1.0",
   "bin": {
     "metabase-gis-taiwan": "scripts/metabase-gis-taiwan.mjs"
@@ -300,6 +300,6 @@ Maintain `ids/local.json`:
 ## 📞 Support
 
 For issues:
-- GitHub Issues: https://github.com/your-org/metabase-gis-taiwan-gis-taiwan/issues
+- GitHub Issues: https://github.com/humorless/metabase-gis-taiwan/issues
 - Discord: #metabase-gis channel
 - Email: gis@yourcompany.com

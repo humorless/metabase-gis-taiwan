@@ -167,7 +167,7 @@ metabase-gis-taiwan/
 git init
 git add .
 git commit -m "Initial Taiwan GIS setup"
-git remote add origin https://github.com/your-org/metabase-gis-taiwan-gis-taiwan.git
+git remote add origin https://github.com/humorless/metabase-gis-taiwan.git
 git push -u origin main
 ```
 
@@ -183,8 +183,8 @@ npm publish --access public
 ```
 
 **Benefits:**
-- ✅ `npm install -g @your-org/metabase-gis-taiwan-gis-taiwan`
-- ✅ `npx @your-org/metabase-gis-taiwan-gis-taiwan setup`
+- ✅ `npm install -g @humorless/metabase-gis-taiwan`
+- ✅ `npx @humorless/metabase-gis-taiwan setup`
 - ✅ Easy updates
 
 ### Option 3: Docker Image
@@ -216,7 +216,7 @@ docker run -v $(pwd):/data metabase-gis-taiwan setup
 
 ### Quick Start:
 ```bash
-git clone https://github.com/your-org/metabase-gis-taiwan-gis-taiwan.git
+git clone https://github.com/humorless/metabase-gis-taiwan.git
 cd metabase-gis-taiwan
 node scripts/mbac-gis.mjs setup --profile local
 ```
