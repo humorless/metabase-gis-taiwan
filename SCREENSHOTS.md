@@ -2,6 +2,16 @@
 
 This directory contains screenshots for the README.md documentation.
 
+For detailed instructions on how to take screenshots, see [TAKING_SCREENSHOTS.md](TAKING_SCREENSHOTS.md).
+
+## Current Metabase Content
+
+The following Metabase content is already created and ready to screenshot:
+
+- **Dashboard**: 台灣 GIS 數據儀表板 (ID: 19) - http://localhost:3000/dashboard/19
+- **Map Card**: 台灣城市地圖 (ID: 123) - http://localhost:3000/card/123
+- **Data Table**: Taiwan Cities (ID: 12) - 22 cities with lat/lng
+
 ## Suggested Screenshots
 
 ### 1. Dashboard Preview (Primary)
