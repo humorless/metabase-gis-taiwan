@@ -26,12 +26,12 @@
 
 ### GitHub Repository
 ```
-github.com/your-org/metabase-gis-taiwan-gis-taiwan
+github.com/humorless/metabase-gis-taiwan
 ```
 
 ### NPM Package
 ```
-@your-org/metabase-gis-taiwan-gis-taiwan
+@humorless/metabase-gis-taiwan
 ```
 
 ### CLI Command
@@ -96,7 +96,7 @@ Automated setup of Taiwan geographic data for Metabase.
 ## Quick Start
 
 ```bash
-git clone https://github.com/your-org/metabase-gis-taiwan-gis-taiwan.git
+git clone https://github.com/humorless/metabase-gis-taiwan.git
 cd metabase-gis-taiwan
 ./quickstart.sh --profile local
 ```
