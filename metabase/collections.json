@@ -1,0 +1,10 @@
+{
+  "gis-analysis": {
+    "name": "GIS數據分析",
+    "description": "台灣地理資訊相關的分析和儀表板"
+  },
+  "sales": {
+    "name": "銷售分析",
+    "description": "銷售數據和趨勢分析"
+  }
+}

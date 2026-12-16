@@ -1,0 +1,15 @@
+{
+  "default_profile": "local",
+  "profiles": {
+    "local": {
+      "url": "http://localhost:3000",
+      "database": "Sample Database",
+      "protected": false
+    },
+    "production": {
+      "url": "https://metabase.yourcompany.com",
+      "database": "Production Database",
+      "protected": true
+    }
+  }
+}
